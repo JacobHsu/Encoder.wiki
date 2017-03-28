@@ -1,3 +1,5 @@
+[Wget](http://gnuwin32.sourceforge.net/packages/wget.htm) for Windows. Binaries   Zip
+
 wget err:
 [Error: stderr maxBuffer exceeded.]
 ---
